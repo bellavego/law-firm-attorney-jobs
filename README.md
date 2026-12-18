@@ -1,31 +1,35 @@
 # Law Firm Attorney Jobs
 
-**1,034 open roles at 139 employers** · updated December 18, 2026
+**1,042 open roles at 142 employers** · updated December 18, 2026
 
 Associate and attorney roles at law firms by practice group: litigation, M&A and corporate, capital markets, IP, labor and employment, real estate, tax.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Morgan and Morgan (181), Lewis Brisbois (137), Jackson Lewis (94), Marshall Dennehey (34), Gordon Rees (32), Berry Appleman and Leiden (31), Fragomen (30), DLA Piper (28)
+**Most openings right now:** Morgan and Morgan (181), Lewis Brisbois (137), Jackson Lewis (94), Marshall Dennehey (34), Fragomen (32), Gordon Rees (32), Berry Appleman and Leiden (31), DLA Piper (29)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Early Career Personal Injury Protection / SIU Attorney (Remote - New York) | USA - NY (Remote) | New Grad | 2026-12-18 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney, Personal Injury Protection/ SIU Attorney (Hybrid - Metro, NY) | USA - NY (Remote) | 3+ yrs | 2026-12-18 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Analyst | IN-Kochi | 3+ yrs | 2026-12-18 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Analyst | IN-Kochi | 0-2 yrs | 2026-12-18 |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Assistant General Counsel, Litigation | Stamford | 4+ yrs | 2026-12-18 |
+| [Nachawati Law](https://www.bellavego.com/firms/nachawati-law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Attorney | Dallas | 0-2 yrs | 2026-12-18 |
+| [Nachawati Law](https://www.bellavego.com/firms/nachawati-law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Attorney | Dallas | 0-2 yrs | 2026-12-18 |
+| [Burr and Forman](https://www.bellavego.com/firms/burr-and-forman?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate Associate Attorney | Atlanta | 3+ yrs | 2026-12-18 |
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate (Bankruptcy and Restructuring - New York) | New York | 2+ yrs | 2026-12-18 |
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate (Litigation - Chicago) | Chicago | 2+ yrs | 2026-12-18 |
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate (Litigation - Miami) | Miami | 2+ yrs | 2026-12-18 |
 | [Saul Ewing Arnstein](https://www.bellavego.com/firms/saul-ewing-arnstein?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate (Litigation - Baltimore) | Baltimore | 2+ yrs | 2026-12-18 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Hybrid - New York Metro/Hudson Valley, NY) | USA - NY (Remote) | 3+ yrs | 2026-12-17 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Expert Trial Attorney, PIP/SIU (Remote - New York) | USA - NY (Remote) | 0-2 yrs | 2026-12-17 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Expert Trial Attorney, Bodily Injury Litigation (Hybrid - New York Metro/Hudson Valley, NY | USA - NY (Remote) | 0-2 yrs | 2026-12-17 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 Years) | US-Boston | 2+ yrs | 2026-12-17 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-8 years) | US-San Diego | 2+ yrs | 2026-12-17 |
-| [Davis Polk](https://www.bellavego.com/firms/davis-polk?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Administrative Assistant - Real Estate | New York | 1+ yr | 2026-12-17 |
+| [Lowndes](https://www.bellavego.com/firms/lowndes?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Tax Associate | Orlando | 2+ yrs | 2026-12-18 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Early Career Personal Injury Protection / SIU Attorney (Remote - New York) | USA - NY (Remote) | New Grad | 2026-12-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Finance Regulatory & Investment Funds Entry-Level Associate Attorney - Fall 2027 | Seattle +more | 2027 FT Grad | 2026-12-17 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Analyst | IN-Kochi | 0-2 yrs | 2026-12-17 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Leveraged Finance/Capital Solutions Of Counsel (New York) | New York | 0-2 yrs | 2026-12-17 |
-| [Brookfield](https://www.bellavego.com/firms/brookfield?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Vice President, Insurance Asset Management Attorney | New York | 5+ yrs | 2026-12-17 |
 | [Brookfield](https://www.bellavego.com/firms/brookfield?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Manager, ABF Fund Finance | Los Angeles | 0-2 yrs | 2026-12-17 |
+| [Brookfield](https://www.bellavego.com/firms/brookfield?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Vice President, Insurance Asset Management Attorney | New York | 5+ yrs | 2026-12-17 |
 | [Bowman and Brooke](https://www.bellavego.com/firms/bowman-and-brooke?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Associate Attorney | Columbia | 2+ yrs | 2026-12-17 |
 | [Bowman and Brooke](https://www.bellavego.com/firms/bowman-and-brooke?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Associate Attorney | Phoenix | 2+ yrs | 2026-12-17 |
 | [Bowman and Brooke](https://www.bellavego.com/firms/bowman-and-brooke?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Associate Attorney | Minneapolis | 2+ yrs | 2026-12-17 |
@@ -41,7 +45,6 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Fried Frank](https://www.bellavego.com/firms/fried-frank?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | M&A / Private Equity Associate / Special Counsel (Secondaries Focus) | United States | 2+ yrs | 2026-12-17 |
 | [Fried Frank](https://www.bellavego.com/firms/fried-frank?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Real Estate Associate (Corporate Transactions) | United States | 4+ yrs | 2026-12-17 |
 | [Fried Frank](https://www.bellavego.com/firms/fried-frank?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Real Estate Associate / Special Counsel (Lender-Side Focus) | United States | 3+ yrs | 2026-12-17 |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Assistant General Counsel, Litigation | Stamford | 4+ yrs | 2026-12-17 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Attorney (Associate) | Austin | 2+ yrs | 2026-12-17 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Client Immigration Representative II | Richardson | 0-2 yrs | 2026-12-17 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Project Assistant | Los Angeles | 3+ yrs | 2026-12-17 |
@@ -68,16 +71,21 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Clark Hill](https://www.bellavego.com/firms/clark-hill?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Banking and Financial Services (Public Finance) Associate - Pittsburgh, PA | Pittsburgh | 3+ yrs | 2026-12-17 |
 | [Clark Hill](https://www.bellavego.com/firms/clark-hill?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Labor & Employment Associate - Detroit, MI | Detroit | 3+ yrs | 2026-12-17 |
 | [Farah and Farah](https://www.bellavego.com/firms/farah-and-farah?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Pre-Suit / Litigation Attorney | Greenville | 0-2 yrs | 2026-12-17 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Analyst | IN-Kochi | 0-2 yrs | 2026-12-17 |
+| [Davis Polk](https://www.bellavego.com/firms/davis-polk?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Administrative Assistant - Real Estate | New York | 1+ yr | 2026-12-17 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, Capital Markets | New York | 2+ yrs | 2026-12-17 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Remote - Fairfax, VA) | USA - VA (Remote) | 3+ yrs | 2026-12-16 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Hybrid - Houston, TX) | USA - TX (Remote) | 3+ yrs | 2026-12-16 |
-| [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, Capital Markets | Houston | 2+ yrs | 2026-12-16 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Expert Trial Attorney, Bodily Injury Litigation (Hybrid - New York Metro/Hudson Valley, NY | USA - NY (Remote) | 0-2 yrs | 2026-12-16 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Expert Trial Attorney, PIP/SIU (Remote - New York) | USA - NY (Remote) | 0-2 yrs | 2026-12-16 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Hybrid - New York Metro/Hudson Valley, NY) | USA - NY (Remote) | 3+ yrs | 2026-12-16 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Consultant | US-San Francisco | 3+ yrs | 2026-12-16 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 Years) | US-Boston | 3+ yrs | 2026-12-16 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Associate | US-Chicago | 3+ yrs | 2026-12-16 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-8 years) | US-San Diego | 2+ yrs | 2026-12-16 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Supervisor | US-Washington DC | 0-2 yrs | 2026-12-16 |
 | [Mercer Advisors](https://www.bellavego.com/firms/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Estate Planning Attorney (San Diego, Orange County, or Bay Area) | Newport Beach +more | 3+ yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Irvine +more | 0-2 yrs | 2026-12-16 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Chicago | 0-2 yrs | 2026-12-16 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Atlanta +more | 0-2 yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Jersey City +more | 0-2 yrs | 2026-12-16 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Atlanta +more | 0-2 yrs | 2026-12-16 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Chicago | 0-2 yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Law Attorney | Philadelphia | 0-2 yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | General Liability Pre Suit Attorney | New York | 1+ yr | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Medical Malpractice Attorney | West Palm Beach | 5+ yrs | 2026-12-16 |
@@ -88,24 +96,18 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | Dickinson Wright | Family Law Associate | Phoenix | 3+ yrs | 2026-12-16 |
 | [Clark Hill](https://www.bellavego.com/firms/clark-hill?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Associate - Philadelphia, PA | Philadelphia | 1+ yr | 2026-12-16 |
 | [Farah and Farah](https://www.bellavego.com/firms/farah-and-farah?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Pre-Suit Attorney | Yulee | 0-2 yrs | 2026-12-16 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Consultant | US-San Francisco | 3+ yrs | 2026-12-16 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Associate | US-Chicago | 3+ yrs | 2026-12-16 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Supervisor | US-Washington DC | 0-2 yrs | 2026-12-16 |
+| [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, Capital Markets | Houston | 2+ yrs | 2026-12-16 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, M&A | Houston | 2+ yrs | 2026-12-16 |
 | General Mills | Intellectual Property Counsel | Minneapolis | 0-2 yrs | 2026-12-16 |
 | [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Counsel-Litigation | Minneapolis +more | 3+ yrs | 2026-12-16 |
-| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Operations Support Analyst - Subpoena | Plano | 0-2 yrs | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 years) | US-San Diego | 2+ yrs | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-7 years) | US-Irvine | 2+ yrs | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 years) | US-Irvine | 2+ yrs | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 years) | US-Los Angeles | 2+ yrs | 2026-12-15 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-7 years) | US-Phoenix | 2+ yrs | 2026-12-15 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Hybrid - Houston, TX) | USA - TX (Remote) | 3+ yrs | 2026-12-15 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Remote - Fairfax, VA) | USA - VA (Remote) | 3+ yrs | 2026-12-15 |
 | [Relativity](https://www.bellavego.com/firms/relativity?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | PBF Technical Specialist I | Long Beach | 1+ yr | 2026-12-15 |
 | [Relativity](https://www.bellavego.com/firms/relativity?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Weld Technical Specialist II | Long Beach | 5+ yrs | 2026-12-15 |
 | [Block](https://www.bellavego.com/firms/block?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Director, Government Affairs | Washington | 12+ yrs | 2026-12-15 |
 | [Block](https://www.bellavego.com/firms/block?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Disputes Resolution Specialist | Bay Area | 3+ yrs | 2026-12-15 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Mass Tort Litigation Attorney | Houston | 2+ yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Mass Tort Litigation Attorney | Tampa | 2+ yrs | 2026-12-15 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Mass Tort Litigation Attorney | Houston | 2+ yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Medical Malpractice & Nursing Home Litigation Attorney | Atlanta +more | 5+ yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Personal Injury Pre Suit Attorney | Los Angeles | 2+ yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Social Security Disability Attorney | Charlotte +more | 0-2 yrs | 2026-12-15 |
@@ -122,6 +124,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Consumer Financial Services Career Associate - Houston | Houston | 5+ yrs | 2026-12-15 |
 | [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Healthcare Litigation Associate - Los Angeles | Los Angeles | 3+ yrs | 2026-12-15 |
 | [WilmerHale](https://www.bellavego.com/firms/wilmerhale?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Commercial Litigation Senior Associate | Seattle | 4+ yrs | 2026-12-15 |
+| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Operations Support Analyst - Subpoena | Plano | 0-2 yrs | 2026-12-15 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Consumer Product Defense Litigation Associate (Junior to Mid-Level) - Sacramento | Sacramento | 2+ yrs | 2026-12-15 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, Data Center Financing | New York +more | 4+ yrs | 2026-12-15 |
 | [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Operations Support Analyst - Subpoena | Plano | 0-2 yrs | 2026-12-15 |
@@ -129,23 +132,30 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Pittsburgh | 3+ yrs | 2026-12-15 |
 | Mastercard | VP, Senior Managing Counsel, Global Competition Law, Compliance and Policy | Purchase | 5+ yrs | 2026-12-15 |
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Patent Prosecution Assistant | Charlotte +more | 3+ yrs | 2026-12-15 |
+| [AIG](https://www.bellavego.com/firms/aig?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Assistant General Counsel, Bad Faith Litigation | NY-New York | 0-2 yrs | 2026-12-14 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 years) | US-San Diego | 2+ yrs | 2026-12-14 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-7 years) | US-Irvine | 2+ yrs | 2026-12-14 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 years) | US-Irvine | 2+ yrs | 2026-12-14 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (3-4 years) | US-Los Angeles | 2+ yrs | 2026-12-14 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-7 years) | US-Phoenix | 5+ yrs | 2026-12-14 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Associate | US-Phoenix | 3+ yrs | 2026-12-14 |
+| [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | General Counsel Outside Litigation / Public Entity Pooling / Northern California | Sacramento | 0-2 yrs | 2026-12-14 |
+| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Dallas - Labor Associate | US - TX - Dallas | 2+ yrs | 2026-12-14 |
+| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Riverside | 4+ yrs | 2026-12-14 |
+| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - San Diego | 4+ yrs | 2026-12-14 |
+| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Los Angeles | 4+ yrs | 2026-12-14 |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate Counsel (Legal & Contracts) | Boston | 3+ yrs | 2026-12-14 |
 | [Boyd and Jenerette](https://www.bellavego.com/firms/boyd-and-jenerette?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Senior Associate Attorney | Savannah | 3+ yrs | 2026-12-14 |
 | [Boyd and Jenerette](https://www.bellavego.com/firms/boyd-and-jenerette?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Partner | Savannah | 10+ yrs | 2026-12-14 |
 | [Boyd and Jenerette](https://www.bellavego.com/firms/boyd-and-jenerette?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Litigation Attorney | Savannah | 0-2 yrs | 2026-12-14 |
-| [AIG](https://www.bellavego.com/firms/aig?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Assistant General Counsel, Bad Faith Litigation | NY-New York | 0-2 yrs | 2026-12-14 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Associate | US-Phoenix | 3+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Disputes - Supreme Court & Appellate Litigation Associate | Washington DC | 2+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate & Finance, Tax, Mid-Level Associate | New York - 200 Liberty | 2+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate & Finance - Tax, Junior Associate | Washington DC | 2+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Disputes, Commercial Litigation Associate, Mid-Level | Los Angeles | 4+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Commercial Litigation Associate, Mid-Level | Houston | 3+ yrs | 2026-12-14 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, Capital Markets | New York | 2+ yrs | 2026-12-14 |
-| [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | General Counsel Outside Litigation / Public Entity Pooling / Northern California | Sacramento | 0-2 yrs | 2026-12-14 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate, Emerging Companies | Silicon Valley | 1+ yr | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Silicon Valley | 4+ yrs | 2026-12-14 |
-| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - San Diego | 4+ yrs | 2026-12-14 |
-| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Dallas - Labor Associate | US - TX - Dallas | 2+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Sacramento | 4+ yrs | 2026-12-14 |
 | [Deutsche Bank](https://www.bellavego.com/firms/deutsche-bank?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Project Finance Services Operations - Account Administrator - Associate | Jacksonville | 2+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Antitrust and Competition - Mid-Level Associate | Washington DC +more | 3+ yrs | 2026-12-14 |
@@ -216,8 +226,6 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Orange County | 4+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Litigation Associate | US - NJ - Berkeley Heights | 2+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Associate | US - NE - Omaha | 2+ yrs | 2026-12-14 |
-| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Los Angeles | 4+ yrs | 2026-12-14 |
-| [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - Riverside | 4+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Traditional Labor Law Associate | US - CA - San Francisco | 4+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Litigation Associate | US - NM - Albuquerque | 2+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Class Action Litigation Associate | US - WA - Seattle | 2+ yrs | 2026-12-14 |
@@ -260,17 +268,13 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Litigation Associate | US - IN - Indianapolis | 2+ yrs | 2026-12-14 |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employment Litigation Associate | US - MI - Grand Rapids | 2+ yrs | 2026-12-14 |
 | [Greystar](https://www.bellavego.com/firms/greystar?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate Counsel, Credit Transactions | City Office Charleston | 1+ yr | 2026-12-14 |
-| [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Associate - TAX - National - TAX - Indirect Tax - Core - Mumbai | Mumbai | 3+ yrs | 2026-12-13 |
-| [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Associate - TAX - National - TAX - Indirect Tax - Core - Mumbai | Mumbai | 3+ yrs | 2026-12-13 |
-| [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | FSO Consulting - Structured Finance - Senior Manager | New York | 7+ yrs | 2026-12-13 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Global Fund Finance - Investor Reporting, Assistant Vice President | New Jersey | 5+ yrs | 2026-12-13 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Global Fund Finance - Credit & Insurance, Assistant Vice President | New Jersey | 5+ yrs | 2026-12-13 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Global Fund Finance - Blackstone Credit, Assistant Vice President | Miami | 5+ yrs | 2026-12-13 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Global Fund Finance, Vice President - Blackstone Credit & Insurance | New Jersey | 5+ yrs | 2026-12-13 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Global Fund Finance, Assistant Vice President - Blackstone Multi-Asset | Miami | 5+ yrs | 2026-12-13 |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Consultant, Regulatory Affairs | Chicago | 10+ yrs | 2026-12-13 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney - Hampton Roads, VA (Remote) | USA - VA (Remote) | 3+ yrs | 2026-12-12 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (San Francisco, CA) | USA - CA (Remote) | 3+ yrs | 2026-12-12 |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Projects & Energy Finance Associate (Multi Office) | Washington +more | 3+ yrs | 2026-12-12 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Employee Benefits and Executive Compensation Associate (Chicago) | Chicago | 2+ yrs | 2026-12-12 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Emerging Growth & Venture Capital Associate (San Diego) | San Diego | 2+ yrs | 2026-12-12 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Emerging Growth & Venture Capital Associate (Chicago) | Chicago | 2+ yrs | 2026-12-12 |
@@ -281,14 +285,12 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Nationwide](https://www.bellavego.com/firms/nationwide?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Actuarial Technical Specialist - Pet Pricing | Ohio - Columbus +more | 0-2 yrs | 2026-12-12 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Leasing - Associate (Mid-Level) | Long Island / Nassau County | 4+ yrs | 2026-12-12 |
 | [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Onboarding Technical Specialist, AVP | Calgary AB 600 +more | 3+ yrs | 2026-12-12 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Complex Litigation Attorney - Special Investigations Unit (Remote, NY Metro Area) | USA - NY (Remote) | 0-2 yrs | 2026-12-11 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Richmond, VA - Remote) | USA - VA (Remote) | 3+ yrs | 2026-12-11 |
-| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Early Career Trial Attorney (Richmond, VA - Remote) | USA - VA (Remote) | New Grad | 2026-12-11 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-7 years) | US-Los Angeles | 2+ yrs | 2026-12-11 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate Attorney (5+ years) | US-San Francisco | 2+ yrs | 2026-12-11 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate Attorney (3+ years) | US-San Francisco | 2+ yrs | 2026-12-11 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | IS Technical Specialist | Columbus | 4+ yrs | 2026-12-11 |
-| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Knowledge & Innovation Lawyer - Technology / Emerging Companies | Silicon Valley +more | 0-2 yrs | 2026-12-11 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (San Francisco, CA) | USA - CA (Remote) | 3+ yrs | 2026-12-11 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney - Hampton Roads, VA (Remote) | USA - VA (Remote) | 3+ yrs | 2026-12-11 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Manager | US-Silicon Valley | 0-2 yrs | 2026-12-11 |
+| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate Vice President, Investment Adviser Regulatory Counsel | New York | 5+ yrs | 2026-12-11 |
+| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Vice President, Senior Commercial Counsel | Los Angeles | 5+ yrs | 2026-12-11 |
+| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Vice President, Investment Adviser Regulatory Counsel | New York | 5+ yrs | 2026-12-11 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Personal Injury Pre-Suit Attorney | Gainesville | 2+ yrs | 2026-12-11 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Personal Injury Pre-Suit Attorney | Jacksonville | 2+ yrs | 2026-12-11 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Trial Attorney | Charlotte | 3+ yrs | 2026-12-11 |
@@ -307,7 +309,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Washington D.C. - Investment Management Group (Regulatory) - Junior Associate | Washington | 2026 FT Grad | 2026-12-11 |
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Finance (Corporate Trust) - Junior Associate | Charlotte | 1+ yr | 2026-12-11 |
 | [Gunderson Dettmer](https://www.bellavego.com/firms/gunderson-dettmer?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | New York - Transactional Tax Associate (Mid-Level) | New York | 3+ yrs | 2026-12-11 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Manager | US-Silicon Valley | 0-2 yrs | 2026-12-11 |
+| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Knowledge & Innovation Lawyer - Technology / Emerging Companies | Silicon Valley +more | 0-2 yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Wilmington | 7+ yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Transportation Litigation Attorneys | Atlanta | 0-2 yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Healthcare & Medical Malpractice Litigation Attorneys | Tampa | 0-2 yrs | 2026-12-11 |
@@ -344,13 +346,17 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Charleston | 0-2 yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Nashville | 7+ yrs | 2026-12-11 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Charlotte | 7+ yrs | 2026-12-11 |
-| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Associate Vice President, Investment Adviser Regulatory Counsel | New York | 5+ yrs | 2026-12-11 |
-| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Vice President, Senior Commercial Counsel | Los Angeles | 5+ yrs | 2026-12-11 |
-| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Vice President, Investment Adviser Regulatory Counsel | New York | 5+ yrs | 2026-12-11 |
 | [PNC](https://www.bellavego.com/firms/pnc?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Counsel, Capital Markets | PA - Pittsburgh (15222) | 3+ yrs | 2026-12-11 |
-| Withum | Commercial Counsel | New York +more | 4+ yrs | 2026-12-10 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (2 years) | US-San Diego | 2+ yrs | 2026-12-10 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (2 years) | US-Phoenix | 2+ yrs | 2026-12-10 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Early Career Trial Attorney (Richmond, VA - Remote) | USA - VA (Remote) | New Grad | 2026-12-10 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Trial Attorney (Richmond, VA - Remote) | USA - VA (Remote) | 3+ yrs | 2026-12-10 |
+| [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Complex Litigation Attorney - Special Investigations Unit (Remote, NY Metro Area) | USA - NY (Remote) | 0-2 yrs | 2026-12-10 |
+| [Nationwide](https://www.bellavego.com/firms/nationwide?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Sr. Trial Attorney | Connecticut - Rocky Hill +more | 8+ yrs | 2026-12-10 |
+| [Nationwide](https://www.bellavego.com/firms/nationwide?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Sr. Trial Attorney | Connecticut - Rocky Hill +more | 8+ yrs | 2026-12-10 |
+| Stewart Title | Commercial Title Examiner | USA NV - Remote | 2+ yrs | 2026-12-10 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Associate | US-Los Angeles | 3+ yrs | 2026-12-10 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate (5-7 years) | US-Los Angeles | 2+ yrs | 2026-12-10 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate Attorney (5+ years) | US-San Francisco | 5+ yrs | 2026-12-10 |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Immigration Associate Attorney (3+ years) | US-San Francisco | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Transactional Tax Associate (LA) | Los Angeles | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Real Estate Associate (New York) | New York | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Real Estate Associate (Washington DC) | Washington | 2+ yrs | 2026-12-10 |
@@ -366,19 +372,16 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Private Equity Associate (Atlanta) | Atlanta | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | M&A Associate (San Francisco or Palo Alto) | San Francisco | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate Associate (Philadelphia) | Philadelphia | 2+ yrs | 2026-12-10 |
-| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Private Equity Associate (New York) | New York | 2+ yrs | 2026-12-10 |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Private Equity Associate (New York) | New York | 3+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Government Contracts Associate | Washington | 2+ yrs | 2026-12-10 |
-| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Capital Markets Associate (San Diego) | San Diego | 3+ yrs | 2026-12-10 |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Capital Markets Associate (San Diego) | San Diego | 5+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate M&A Associate (San Diego) | San Diego | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | M&A Associate (Austin) | Austin | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Attorney - Litigation (Product Liability, Mass Torts & Class Actions - Philadelphia) | Philadelphia | 0-2 yrs | 2026-12-10 |
-| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Emerging Growth & Venture Capital Attorney (Professional Track) | Reston +more | 5+ yrs | 2026-12-10 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Business Banking Closing Specialist Sr. | Macon | 1+ yr | 2026-12-10 |
-| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | IP/Patent Administrator | San Diego | 0-2 yrs | 2026-12-10 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | IS Technical Specialist | Columbus | 4+ yrs | 2026-12-10 |
 | [Relativity](https://www.bellavego.com/firms/relativity?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Technical Specialist, Sr CNC Programmer | Long Beach | 5+ yrs | 2026-12-10 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Personal Injury Associate Attorney | Philadelphia | 1+ yr | 2026-12-10 |
 | [Scotiabank](https://www.bellavego.com/firms/scotiabank?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Director, Legal Counsel, Capital Markets | Dallas | 3+ yrs | 2026-12-10 |
-| [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | CBS - Immigration Admin | Jakarta | 0-2 yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Legal, Technology Legal Transactional Attorney, Vice President, New York City | New York | 5+ yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Legal, Litigation - Regulatory, Vice President, New York | New York | 5+ yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Legal, PWM Mortgage Lending Attorney, Vice President, Dallas or New York | Dallas | 5+ yrs | 2026-12-10 |
@@ -390,14 +393,13 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Skadden](https://www.bellavego.com/firms/skadden?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Palo Alto/San Francisco - Corporate (Private Equity) - Mid-to-Senior Level Associate | Palo Alto | 2023 FT Grad | 2026-12-10 |
 | [NYC Law Department](https://www.bellavego.com/firms/nyc-law-department?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Assistant Corporation Counsel, Commercial and Real Estate Litigation Division | New York | None required | 2026-12-10 |
 | [NYC Law Department](https://www.bellavego.com/firms/nyc-law-department?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Assistant Unit Chief, Tort Division - Special Litigation Unit, Child Victims Act (CVA) | New York | None required | 2026-12-10 |
-| [NYC Bronx District Attorney](https://www.bellavego.com/firms/nyc-bronx-district-attorney?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Supervising Assistant District Attorney (Day) | New York | 4+ yrs | 2026-12-10 |
-| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Senior Business Immigration Associate | US-Los Angeles | 3+ yrs | 2026-12-10 |
+| NYC Bronx District Attorney | Supervising Assistant District Attorney (Day) | New York | 4+ yrs | 2026-12-10 |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Emerging Growth & Venture Capital Attorney (Professional Track) | Reston +more | 5+ yrs | 2026-12-10 |
 | [RSM US](https://www.bellavego.com/firms/rsm-us?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Financial Investigations & Dispute Advisory Services Manager - Post Acquisition Disputes | Boston | 0-2 yrs | 2026-12-10 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Legal & Compliance - Corporate Employment Attorney, SVP | New York +more | 0-2 yrs | 2026-12-10 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Junior Global Litigation Analyst | Los Angeles | 0-2 yrs | 2026-12-10 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Junior Global Litigation Analyst | Los Angeles | 0-2 yrs | 2026-12-10 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Health Care & FDA Associate (Junior-Mid Level; Location Flexible) | Washington +more | 2+ yrs | 2026-12-10 |
-| Stewart Title | Commercial Title Examiner | USA NV - Remote | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Attorney - Litigation (Professional Track) | San Francisco | 0-2 yrs | 2026-12-10 |
 | [Nelson Mullins](https://www.bellavego.com/firms/nelson-mullins?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Corporate and Private Equity Associate | Atlanta | 3+ yrs | 2026-12-10 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Boston | 0-2 yrs | 2026-12-10 |
@@ -410,10 +412,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Healthcare & Medical Malpractice Litigation Attorneys | Hartford | 7+ yrs | 2026-12-10 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Healthcare & Medical Malpractice Litigation Attorneys | Newark | 7+ yrs | 2026-12-10 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Pittsburgh | 0-2 yrs | 2026-12-10 |
-| [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Wayne | 7+ yrs | 2026-12-10 |
-| [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs) | Civil Litigation Attorneys | Newark | 7+ yrs | 2026-12-10 |
 
-…and 634 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs).
+…and 642 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs).
 
 ## How this list works
 
