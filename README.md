@@ -8,9 +8,9 @@ Associate and attorney roles at law firms and other legal employers: litigation,
 2. A role is free for everyone once it is three days old. 39 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-trial), card needed, then $17 a month.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**1,468 open postings from 249 employers on our board** (1,032 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.search)
+**1,470 open postings from 250 employers on our board** (1,034 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.search)
 
-**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 645 postings state pay and 18 state a closing date.
+**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 647 postings state pay and 18 state a closing date.
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (39)](#new-in-the-last-3-days-39)
 
@@ -434,7 +434,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.firm) | [Traditional Labor Associate](https://www.bellavego.com/jobs/jackson-lewis-traditional-labor-associate-4bd7c5f?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.role) | See posting | 2+ yrs (est.) |  | Dec 14 | [Apply](https://www.bellavego.com/jobs/jackson-lewis-traditional-labor-associate-4bd7c5f?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.apply) |
 | [Jackson Lewis](https://www.bellavego.com/firms/jackson-lewis?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.firm) | [Labor Of Counsel](https://www.bellavego.com/jobs/jackson-lewis-labor-of-counsel-0a92a38?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.role) | See posting | 0-2 yrs (est.) | Varies | Dec 14 | [Apply](https://www.bellavego.com/jobs/jackson-lewis-labor-of-counsel-0a92a38?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.apply-city) · [2](https://www.bellavego.com/jobs/jackson-lewis-labor-of-counsel-299bffb?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.apply-city) |
 
-…and 865 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.more).
+…and 867 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.more).
 
 ## New in the last 3 days (39)
 
