@@ -8,7 +8,7 @@ Associate and attorney roles at law firms and other legal employers: litigation,
 2. A role is free for everyone once it is three days old. 5 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-trial), card needed, then $17 a month.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**1,621 open postings from 282 employers on our board** (1,129 different jobs; some are posted once per office) · updated December 28, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.search)
+**1,621 open postings from 282 employers on our board** (1,129 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.search)
 
 **Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 821 postings state pay and 18 state a closing date.
 
