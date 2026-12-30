@@ -2,30 +2,49 @@
 
 Associate and attorney roles at law firms and other legal employers: litigation, M&A and corporate, capital markets, IP, labor and employment, real estate, tax.
 
-**How to open a role**
+**1,143 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 27 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (27)](#new-in-the-last-3-days-27)
 
-**1,667 open postings from 300 employers on our board** (1,170 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.search)
+**Closing in the next 14 days (7 jobs)**
+
+- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY
+- **Jan 4** · [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Cisco · Washington, DC +3 · [1 more at Cisco](https://www.bellavego.com/firms/cisco?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
+- **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Salesforce · San Francisco, CA +2
+- **Jan 9** · [Sr. Trial Attorney](https://www.bellavego.com/jobs/nationwide-sr-trial-attorney-a4e7671?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Nationwide · New York, NY
+- **Jan 9** · [Corporate Counsel, Commercial Legal](https://www.bellavego.com/jobs/salesforce-corporate-counsel-commercial-legal-5739297?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Salesforce · Denver, CO +2
+- [More closing dates](#more-closing-dates)
+
+**Newest free jobs**
+
+- [Labor Of Counsel](https://www.bellavego.com/jobs/jackson-lewis-labor-of-counsel-7ea064e?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Jackson Lewis · See posting · posted Dec 24
+- [Immigration Attorney](https://www.bellavego.com/jobs/oguz-law-immigration-attorney-54d75cb?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Oguz Law · Walnut Creek, CA · posted Dec 24
+- [Family Law Attorney (CO)](https://www.bellavego.com/jobs/petrelli-previtera-family-law-attorney-co-c82378c?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Petrelli Previtera · Denver, CO · posted Dec 24
+- [Criminal Defense Attorney](https://www.bellavego.com/jobs/price-benowitz-criminal-defense-attorney-baec366?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Price Benowitz · Richmond, VA · posted Dec 24
+- [Associate Attorney](https://www.bellavego.com/jobs/levin-and-nalbandyan-associate-attorney-7814d62?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Levin and Nalbandyan · Studio City, Bakersfield · posted Dec 24
+
+**Members can open 27 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-new) or [the titles below](#new-in-the-last-3-days-27). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
+
+**1,667 open postings from 300 employers on our board** (1,170 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 835 postings state pay and 18 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (27)](#new-in-the-last-3-days-27)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
-## Closing soonest
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Dec 31 | Hodgson Russ | [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
-| Jan 4 | Cisco | [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing)<br>[Corporate Counsel: Americas Sales Legal (Hybrid)](https://www.bellavego.com/jobs/cisco-corporate-counsel-americas-sales-legal-hybrid-65dc374?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
-| Jan 7 | Salesforce | [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
-| Jan 9 | Nationwide | [Sr. Trial Attorney](https://www.bellavego.com/jobs/nationwide-sr-trial-attorney-a4e7671?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
-| Jan 9 | Salesforce | [Corporate Counsel, Commercial Legal](https://www.bellavego.com/jobs/salesforce-corporate-counsel-commercial-legal-5739297?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
 | Jan 12 | Cisco | [Principal Corporate Counsel: Security Governance and Operations](https://www.bellavego.com/jobs/cisco-principal-corporate-counsel-security-governance-and-operations-6be9c51?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
 | Jan 16 | Columbia Threadneedle | [Senior Counsel-Litigation](https://www.bellavego.com/jobs/columbia-threadneedle-senior-counsel-litigation-221ec3d?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
 | Jan 16 | Kane Russell Coleman Logan | [Associate - Injury Litigation](https://www.bellavego.com/jobs/kane-russell-coleman-logan-associate-injury-litigation-0253114?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
+| Jan 22 | Energy Transfer | [Senior Counsel - Litigation](https://www.bellavego.com/jobs/energy-transfer-senior-counsel-litigation-aeb42a4?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
+| Jan 31 | Fiserv | [Corporate and Securities Counsel](https://www.bellavego.com/jobs/fiserv-corporate-and-securities-counsel-c1875bd?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing)<br>[Senior Legal Counsel, Commercial Transactions](https://www.bellavego.com/jobs/fiserv-senior-legal-counsel-commercial-transactions-b9a2a6e?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
+| Jan 31 | Thomson Reuters | [Associate Sales Executive, Tax Workflow](https://www.bellavego.com/jobs/thomson-reuters-associate-sales-executive-tax-workflow-b13bf86?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
+| Feb 21 | Skadden | [New York - Mergers & Acquisitions Mid-Level Associate (CG10334011)](https://www.bellavego.com/jobs/skadden-new-york-mergers-acquisitions-mid-level-associate-cg10334011-62fed07?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
+| Mar 21 | Booz Allen | [Legal Investigations Associate General Counsel](https://www.bellavego.com/jobs/booz-allen-legal-investigations-associate-general-counsel-d5324d0?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.deadlines).
 
