@@ -2,30 +2,28 @@
 
 Associate and attorney roles at law firms and other legal employers: litigation, M&A and corporate, capital markets, IP, labor and employment, real estate, tax.
 
-**1,174 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
+**1,174 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (33)](#new-in-the-last-3-days-33)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 33 newest roles here now ([titles](#new-in-the-last-3-days-33)).
 
 **Closing in the next 7 days (7 jobs)**
 
-- **Dec 31** · [Project Development & Finance Associate (3-6 years): Firmwide](https://www.bellavego.com/jobs/holland-and-hart-project-development-finance-associate-3-6-years-firmwide-fbac8ae?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Holland and Hart · Anchorage, AK · [1 more at Holland and Hart](https://www.bellavego.com/firms/holland-and-hart?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
-- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY
-- **Jan 4** · [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Cisco · Washington, DC +3 · [1 more at Cisco](https://www.bellavego.com/firms/cisco?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
-- **Jan 4** · [Legal Counsel II - Enterprise Legal Regulatory, FDA/Life Sciences](https://www.bellavego.com/jobs/medtronic-legal-counsel-ii-enterprise-legal-regulatory-fda-life-sciences-1068882?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Medtronic · Minneapolis, MN +1
-- **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Salesforce · San Francisco, CA +2
+- **Dec 31** · [Project Development & Finance Associate (3-6 years): Firmwide](https://www.bellavego.com/jobs/holland-and-hart-project-development-finance-associate-3-6-years-firmwide-fbac8ae?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Holland and Hart · Anchorage, AK · $220K-$270K a year · [1 more at Holland and Hart](https://www.bellavego.com/firms/holland-and-hart?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
+- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY · $128K-$148K a year
+- **Jan 4** · [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Cisco · Washington, DC +3 · $256K-$373K a year · [1 more at Cisco](https://www.bellavego.com/firms/cisco?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
+- **Jan 4** · [Legal Counsel II - Enterprise Legal Regulatory, FDA/Life Sciences](https://www.bellavego.com/jobs/medtronic-legal-counsel-ii-enterprise-legal-regulatory-fda-life-sciences-1068882?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Medtronic · Minneapolis, MN +1 · $162K-$244K a year
+- **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Salesforce · San Francisco, CA +2 · $238K-$345K a year
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (33)](#new-in-the-last-3-days-33)
 
 **Newest free jobs**
 
-- [EMPLOYMENT LAW STAFF ATTORNEY (CWJC)](https://www.bellavego.com/jobs/community-legal-aid-employment-law-staff-attorney-cwjc-d78779f?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Community Legal Aid · Worcester, MA · posted Dec 28
-- [Humanitarian Immigration and/or Removal Attorney - TVisa, UVisa & VAWA (Remote)](https://www.bellavego.com/jobs/mangone-law-firm-humanitarian-immigration-and-or-removal-attorney-tvisa-uvisa-vawa-remo-5d3d59e?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Mangone Law Firm · See posting · posted Dec 28
+- [EMPLOYMENT LAW STAFF ATTORNEY (CWJC)](https://www.bellavego.com/jobs/community-legal-aid-employment-law-staff-attorney-cwjc-d78779f?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Community Legal Aid · Worcester, MA · $109K a year · posted Dec 28
+- [Humanitarian Immigration and/or Removal Attorney - TVisa, UVisa & VAWA (Remote)](https://www.bellavego.com/jobs/mangone-law-firm-humanitarian-immigration-and-or-removal-attorney-tvisa-uvisa-vawa-remo-5d3d59e?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Mangone Law Firm · See posting · $95K-$150K a year · posted Dec 28
 - [Workers' Compensation Attorney](https://www.bellavego.com/jobs/morgan-and-morgan-workers-compensation-attorney-9762980?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Morgan and Morgan · Greenville, SC · posted Dec 28
 - [Trial Partner](https://www.bellavego.com/jobs/nachawati-law-trial-partner-84e15cc?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Nachawati Law · Dallas, TX · posted Dec 28
 - [Associate Attorney - Civil Litigation](https://www.bellavego.com/jobs/bremer-whyte-associate-attorney-civil-litigation-a663f26?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Bremer Whyte · Mission Viejo, Woodland Hills · posted Dec 28
-
-**A free account opens 33 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-new) or [the titles below](#new-in-the-last-3-days-33). Sign in with Google, no card.
 
 **Closest lists:** [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
@@ -33,7 +31,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (3
 
 **Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 904 postings state pay and 23 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -522,4 +520,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/law-firm-attorney-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/law-firm-attorney-jobs/issues/new).
