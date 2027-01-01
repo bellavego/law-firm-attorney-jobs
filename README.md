@@ -6,10 +6,8 @@ Associate and attorney roles at law firms and other legal employers: litigation,
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 27 newest roles here now ([titles](#new-in-the-last-3-days-27)).
 
-**Closing in the next 7 days (7 jobs)**
+**Closing in the next 7 days (4 jobs)**
 
-- **Dec 31** · [Project Development & Finance Associate (3-6 years): Firmwide](https://www.bellavego.com/jobs/holland-and-hart-project-development-finance-associate-3-6-years-firmwide-fbac8ae?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Holland and Hart · Anchorage, AK · $220K-$270K a year · [1 more at Holland and Hart](https://www.bellavego.com/firms/holland-and-hart?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
-- **Dec 31** · [Banking & Finance Associate](https://www.bellavego.com/jobs/hodgson-russ-banking-finance-associate-044c515?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Hodgson Russ · Buffalo, NY · $128K-$148K a year
 - **Jan 4** · [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Cisco · Washington, DC +3 · $256K-$373K a year · [1 more at Cisco](https://www.bellavego.com/firms/cisco?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.closing-more)
 - **Jan 4** · [Legal Counsel II - Enterprise Legal Regulatory, FDA/Life Sciences](https://www.bellavego.com/jobs/medtronic-legal-counsel-ii-enterprise-legal-regulatory-fda-life-sciences-1068882?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Medtronic · Minneapolis, MN +1 · $162K-$244K a year
 - **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-closing) · Salesforce · San Francisco, CA +2 · $238K-$345K a year
@@ -29,7 +27,7 @@ Jump to: [New in the last 3 days (27)](#new-in-the-last-3-days-27)
 
 **1,714 open postings from 318 employers on our board** (1,201 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 904 postings state pay and 23 state a closing date.
+**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 904 postings state pay and 20 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
