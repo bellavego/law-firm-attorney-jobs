@@ -2,7 +2,7 @@
 
 Associate and attorney roles at law firms and other legal employers: litigation, M&A and corporate, capital markets, IP, labor and employment, real estate, tax.
 
-**1,175 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
+**1,173 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 73 newest roles here now ([titles](#new-in-the-last-3-days-73)).
 
@@ -448,7 +448,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 | [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.firm) | [Expert Trial Attorney, Bodily Injury Litigation (Hybrid - New York Metro/Hudson Valley, NY)](https://www.bellavego.com/jobs/allstate-expert-trial-attorney-bodily-injury-litigation-hybrid-new-york-metro-h-2a4d681?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.role) | Remote | 0-2 yrs (est.) |  | Dec 16 | [Apply](https://www.bellavego.com/jobs/allstate-expert-trial-attorney-bodily-injury-litigation-hybrid-new-york-metro-h-2a4d681?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.apply) |
 | [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.firm) | [Expert Trial Attorney, PIP/SIU (Remote - New York)](https://www.bellavego.com/jobs/allstate-expert-trial-attorney-pip-siu-remote-new-york-0094cdf?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.role) | Remote | 0-2 yrs (est.) |  | Dec 16 | [Apply](https://www.bellavego.com/jobs/allstate-expert-trial-attorney-pip-siu-remote-new-york-0094cdf?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.apply) |
 
-…and 1,120 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.more).
+…and 1,116 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.more).
 
 ## New in the last 3 days (73)
 
@@ -486,9 +486,9 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**1,771 open postings from 324 employers on our board** (1,248 different jobs; some are posted once per office).
+**1,767 open postings from 323 employers on our board** (1,246 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 919 postings state pay and 19 state a closing date.
+**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 917 postings state pay and 19 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?template=role.yml).
 
