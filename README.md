@@ -2,7 +2,7 @@
 
 Associate and attorney roles at law firms and other legal employers: litigation, M&A and corporate, capital markets, IP, labor and employment, real estate, tax.
 
-**1,174 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
+**1,174 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 27 newest roles here now ([titles](#new-in-the-last-3-days-27)).
 
@@ -23,13 +23,7 @@ Jump to: [New in the last 3 days (27)](#new-in-the-last-3-days-27)
 - [Trial Partner](https://www.bellavego.com/jobs/nachawati-law-trial-partner-84e15cc?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Nachawati Law · Dallas, TX · posted Dec 28
 - [Associate Attorney - Civil Litigation](https://www.bellavego.com/jobs/bremer-whyte-associate-attorney-civil-litigation-a663f26?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.top-free) · Bremer Whyte · Mission Viejo, Woodland Hills · posted Dec 28
 
-**Closest lists:** [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
-
-**1,714 open postings from 318 employers on our board** (1,201 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 904 postings state pay and 20 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Closest lists:** [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) · [Public Defender, Prosecutor and Government Attorney Jobs](https://github.com/bellavego/public-defender-government-law-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
 ## More closing dates
 
@@ -487,9 +481,17 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 …and 2 more on [BellAveGo](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=law-firm-attorney-jobs&utm_content=law-firm-attorney-jobs.more-new).
 
+## This list in numbers
+
+**1,714 open postings from 318 employers on our board** (1,201 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** DLA Piper (54), Morgan and Morgan (51), Marshall Dennehey (43), Wilson Sonsini (35), Lewis Brisbois (31), Kelley Drye (29). 904 postings state pay and 20 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/law-firm-attorney-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
